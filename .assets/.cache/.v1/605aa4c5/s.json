@@ -1,1 +1,1 @@
-{"run":"50705354347","url":"","port":"","health":"","restarts":0,"up":5209,"ts":1797820479,"status":"running","err":"telegram.error.NetworkError: Bad Gateway","next":"","next_ts":0}
+{"run":"50705354347","url":"","port":"","health":"","restarts":0,"up":5511,"ts":1797820781,"status":"running","err":"telegram.error.NetworkError: Bad Gateway","next":"","next_ts":0}
